@@ -1,0 +1,90 @@
+/* General */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    min-height: 100vh;
+    background-color: #0d6efd;
+    padding-top: 20px;
+    position: fixed;
+    width: 220px;
+    top: 0;
+    left: 0;
+}
+
+.sidebar a {
+    color: #fff;
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background-color: #0a58ca;
+    border-left: 4px solid #fff;
+}
+
+.sidebar .brand {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    margin-bottom: 10px;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+/* Cards */
+.stat-card {
+    border-radius: 12px;
+    padding: 20px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.stat-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.bg-blue   { background-color: #0d6efd; }
+.bg-green  { background-color: #198754; }
+.bg-orange { background-color: #fd7e14; }
+.bg-red    { background-color: #dc3545; }
+
+/* Table */
+.table thead {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+/* Navbar top */
+.top-navbar {
+    background-color: #fff;
+    padding: 12px 25px;
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-navbar .user-info {
+    font-weight: 600;
+    color: #0d6efd;
+}
